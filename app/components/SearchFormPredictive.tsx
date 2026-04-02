@@ -1,5 +1,5 @@
 import {useFetcher, useNavigate} from 'react-router';
-import React, {useRef, useEffect} from 'react';
+import {useEffect, useRef, type ChangeEvent, type MutableRefObject, type ReactNode} from 'react';
 import {useAside} from './Aside';
 
 export const SEARCH_ENDPOINT = '/search';
@@ -61,11 +61,11 @@ export function SearchFormPredictive({
 
 /**
  * @typedef {(args: {
- *   fetchResults: (event: React.ChangeEvent<HTMLInputElement>) => void;
+ *   fetchResults: (event: ChangeEvent<HTMLInputElement>) => void;
  *   goToSearch: () => void;
- *   inputRef: React.MutableRefObject<HTMLInputElement | null>;
+ *   inputRef: MutableRefObject<HTMLInputElement | null>;
  *   fetcher: Fetcher<PredictiveSearchReturn>;
- * }) => React.ReactNode} SearchFormPredictiveChildren
+ * }) => ReactNode} SearchFormPredictiveChildren
  */
 /**
  * @typedef {Omit<FormProps, 'children'> & {

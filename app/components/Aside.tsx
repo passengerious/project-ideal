@@ -1,5 +1,4 @@
-import {createContext, useContext, useEffect, useState} from 'react';
-import {useId} from 'react';
+import {createContext, useContext, useEffect, useId, useState, type ReactNode} from 'react';
 
 /**
  * A side bar component with Overlay
@@ -11,9 +10,9 @@ import {useId} from 'react';
  * </Aside>
  * ```
  * @param {{
- *   children?: React.ReactNode;
+ *   children?: ReactNode;
  *   type: AsideType;
- *   heading: React.ReactNode;
+ *   heading: ReactNode;
  * }}
  */
 export function Aside({children, heading, type}) {
@@ -92,5 +91,3 @@ export function useAside() {
  *   close: () => void;
  * }} AsideContextValue
  */
-
-/** @typedef {import('react').ReactNode} ReactNode */

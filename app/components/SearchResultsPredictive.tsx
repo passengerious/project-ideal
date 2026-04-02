@@ -1,6 +1,6 @@
 import {Link, useFetcher} from 'react-router';
 import {Image, Money} from '@shopify/hydrogen';
-import React, {useRef, useEffect} from 'react';
+import {useEffect, useRef, type MutableRefObject, type ReactNode} from 'react';
 import {
   getEmptyPredictiveSearchResult,
   urlWithTrackingParams,
@@ -10,7 +10,7 @@ import {useAside} from './Aside';
 /**
  * Component that renders predictive search results
  * @param {SearchResultsPredictiveProps}
- * @return {React.ReactNode}
+ * @return {ReactNode}
  */
 export function SearchResultsPredictive({children}) {
   const aside = useAside();
@@ -227,7 +227,7 @@ function SearchResultsPredictiveQueries({queries, queriesDatalistId}) {
 
 /**
  * @param {{
- *   term: React.MutableRefObject<string>;
+ *   term: MutableRefObject<string>;
  * }}
  */
 function SearchResultsPredictiveEmpty({term}) {
